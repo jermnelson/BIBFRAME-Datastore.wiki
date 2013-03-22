@@ -5,7 +5,7 @@ For the [Authority](http://bibframe.org/vocab/Authority.html), [Annotation](http
 ## Creative Work keys
 `bibframe:Work:{int}` All bibframe Instances have a hash with the int being a global variable from the Redis data server.
 
-`bibframe:Work:{int}:title` If the Work has a title, this key returns a hash of title information including other metadata schema standards like rda:preferredTitleForTheWork.
+`bibframe:Work:{int}:title` If the Work has a title, this key returns a hash of title information including other metadata schema standards like `rda:preferredTitleForTheWork`.
 
 ## Instance keys
 `bibframe:Instance:{int}` All bibframe Instances have a hash at this key with the integer coming from the 
@@ -13,3 +13,8 @@ global `bibframe:Instance` incr variable in the Redis data server.
 
 `bibframe:Instance:{int}:rda:identifierForTheManifestation` is a hash containing such sub-keys as `ils-bib-number` that contains the legacy ILS bibliographic number of a MARC21 record.
 
+
+## Instance Supporting keys
+`isbn-hash` All ISBN numbers are in this hash, givnt the isbn's bibframe:Instance 
+
+`issn-hash` All ISSN numbers are in this hash, given an ISSN, returns the bibframe:Instance
