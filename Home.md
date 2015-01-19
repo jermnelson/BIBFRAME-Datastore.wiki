@@ -1,16 +1,20 @@
 BIBFRAME-Datastore wiki
 ========================
-The BIBFRAME-Datastore project is a collection of Redis configuration files, 
-Lua, and C utilities that support an implementation of the 
-[BIBFRAME Vocabulary][bf] using the NoSQL [Redis][redis] and is one of 
-[two][ALA} core projects of the [Redis Library Services Platform][RLSP].
+The BIBFRAME-Datastore project is a collection of [Fedora Commons][FC], 
+[Elastic Search][ES], and [Fuseki Triplestore][FS] configuration files and
+helper utilities for a [BIBFRAME][bf] linked-data store. This project is 
+used as the data storage back-end for the Library of Congress's [BIBFRAME Catalog][BC] 
+and Colorado College's [TIGER Catalog][TIGER] projects.
 
+This project can be run as a standalone but is better utilized if the [Fedora Falco][FALCO]
+REST API is used to interact with the datastore.
 
+*  [Installing](wiki/Installing) 
 
-* Installing 
-* [BIBFRAME Redis Key Conventions](wiki/BIBFRAME-Redis-Key-Names)
-
-[ALA]: https://github.com/jermnelson/aristotle-library-apps
+[BC]: https://github.com/jermnelson/bibframe-catalog
 [bf]: http://bibframe.org/vocab/
-[redis]: http://redis.io/
-[RLSP]: https://github.com/jermnelson/redis-library-services-platform
+[ES]: http://www.elasticsearch.org/
+[FALCO]: https://github.com/jermnelson/fedora-falco
+[FC]: http://fedora-commons.org/
+[FS]: https://jena.apache.org/documentation/serving_data/
+[TIGER]: https://github.com/Tutt-Library/tiger-catalog
