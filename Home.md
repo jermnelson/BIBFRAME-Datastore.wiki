@@ -6,7 +6,7 @@ helper utilities for a [BIBFRAME][bf] linked-data store. This project is
 used as the data storage back-end for the Library of Congress's [BIBFRAME Catalog][BC] 
 and Colorado College's [TIGER Catalog][TIGER] projects.
 
-This project can be run as a standalone but is better utilized if the [Fedora Falco][FALCO]
+This project can be run as a standalone but is better utilized if the [Semantic Server][SEMSRV]
 REST API is used to interact with the datastore.
 
 *  [Installing](wiki/Installing) 
@@ -14,7 +14,7 @@ REST API is used to interact with the datastore.
 [BC]: https://github.com/jermnelson/bibframe-catalog
 [bf]: http://bibframe.org/vocab/
 [ES]: http://www.elasticsearch.org/
-[FALCO]: https://github.com/jermnelson/fedora-falco
 [FC]: http://fedora-commons.org/
 [FS]: https://jena.apache.org/documentation/serving_data/
+[SEMSRV]: https://github.com/jermnelson/semantic-server
 [TIGER]: https://github.com/Tutt-Library/tiger-catalog
