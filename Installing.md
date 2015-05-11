@@ -12,6 +12,7 @@
 ## From source
 
 1.  Clone [BIBFRAME Datastore](https://github.com/jermnelson/BIBFRAME-Datastore)
+
     `git clone https://github.com/jermnelson/BIBFRAME-Datastore bibframe-datastore`
 
 1.  Change directories to the bibframe-datastore and run the git submodule commands
@@ -25,6 +26,7 @@
 1.  The `bibframe-datastore` directory should now have this file directory 
     structure:
 
+```
     /logs
     /repository
     /search
@@ -47,6 +49,7 @@
     runserver.py
     setup.py
     VERSION
+```
     
 
 1.  Proceed to [Setup Server](Setup-Server) for setting up the required backend 
