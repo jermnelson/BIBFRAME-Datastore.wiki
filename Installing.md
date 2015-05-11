@@ -17,10 +17,11 @@
 1.  Change directories to the bibframe-datastore and run the git submodule commands
     to initialize the semantic server submodule.
 
+```
     $ cd bibframe-datastore
     $ git submodule init
     $ git submodule update
-
+```
 1.  The `bibframe-datastore` directory should now have this file directory 
     structure:
 
