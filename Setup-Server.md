@@ -21,7 +21,6 @@ $ unzip jena-fuseki1-1.1.2-distribution.zip
 $ cd jena-fuseki1-1.1.2-distribution
 ```
 1.  Copy the following directories to the `bibframe-datastore` directory:
-
 ```
 $ cp -rf *.* ~/bibframe-datastore/triplestore/
 ``` 
