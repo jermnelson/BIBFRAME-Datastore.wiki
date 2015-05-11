@@ -15,20 +15,20 @@ To install Fuskei for BIBFRAME Datastore, follow these steps:
 
 1.  Download the Fuseki 1.1.2 binary distribution, unzip the file, and change to the Fuseki 
     directory.
-
+```
     $ wget http://mirror.metrocast.net/apache/jena/binaries/jena-fuseki1-1.1.2-distribution.zip
     $ unzip jena-fuseki1-1.1.2-distribution.zip
     $ cd jena-fuseki1-1.1.2-distribution
-
+```
 1.  Copy the following directories to the `bibframe-datastore` directory:
-
+```
     $ cp -rf *.* ~/bibframe-datastore/triplestore/
-    
+``` 
 1.  Make a `store` directory where the Fuskei instance in the BIBFRAME-Datastore will 
     store actually its data.
-
+```
     $ mkdir store 
-    
+``` 
 
 ### Fedora Repository
 In a simple BIBFRAME Datastore set-up, Fedora is run from the 
